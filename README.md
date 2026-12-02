@@ -1,29 +1,35 @@
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:075985,60:0284c7,100:2563eb&height=230&section=header&text=ATTADA%20JAI%20SAI%20KUMAR&fontSize=38&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Cloud%20DevOps%20Engineer%20%7C%20AWS%20%7C%20Azure%20%7C%20Kubernetes&descAlignY=58&descSize=17"/>
+<!-- PREMIUM ANIMATED HEADER -->
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+Engineer;AWS+%26+Azure+Cloud+Engineer;Docker+%26+Kubernetes+Specialist;CI%2FCD+Pipeline+Automation;Terraform+%7C+Jenkins+%7C+Ansible;Infrastructure+Automation+%26+Monitoring;Building+Reliable+Cloud+Solutions" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0c2340,45:075985,75:0369a1,100:0ea5e9&height=250&section=header&text=ATTADA%20JAI%20SAI%20KUMAR&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=CLOUD%20DEVOPS%20ENGINEER%20%7C%20AWS%20%7C%20AZURE%20%7C%20KUBERNETES&descSize=15&descAlignY=58&descColor=bae6fd"/>
 
-<br/>
+<!-- PROFESSIONAL TYPING ANIMATION -->
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+Engineer;AWS+%7C+Azure+Cloud+Engineering;Kubernetes+%26+Docker+Orchestration;CI%2FCD+Pipeline+Automation;Terraform+%7C+Jenkins+%7C+Ansible;Building+Reliable+Cloud+Infrastructure;Production+Reliability+%26+Monitoring"/>
+
+<br/><br/>
 
 <a href="mailto:jaisaikumar002@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/in/attada-jaisakumar">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://github.com/jaisaikumar002-debug">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=jaisaikumar002-debug&label=PROFILE%20VIEWS&color=0284c7&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=jaisaikumar002-debug&label=PROFILE%20VISITORS&color=0284c7&style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Experience-2%2B%20Years-0f172a?style=for-the-badge&logo=briefcase&logoColor=38bdf8"/>
 
 <img src="https://img.shields.io/badge/Location-India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=38bdf8"/>
-<img src="https://img.shields.io/badge/Experience-2%2B%20Years-0f172a?style=for-the-badge&logo=briefcase&logoColor=38bdf8"/>
 
 </div>
 
@@ -35,7 +41,7 @@
 
 ### Engineering scalable cloud infrastructure and reliable deployment pipelines.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3&section=header&reversal=false"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c2340,100:0ea5e9&height=3&section=header"/>
 
 </div>
 
@@ -63,7 +69,7 @@
 
 ---
 
-# 🛠️ TECHNICAL SKILLS
+# 🛠️ TECHNOLOGY STACK
 
 <div align="center">
 
@@ -119,14 +125,13 @@
 
 ## Cloud DevOps Engineer | Tata Consultancy Services (TCS)
 
-<details open>
-<summary><b>GE Aerospace Account | April 2024 – Present</b></summary>
-
-<br/>
+**Client:** GE Aerospace
 
 **Location:** Visakhapatnam, India
 
-**Role:** Cloud Infrastructure, DevOps Engineering & Production Support
+**Duration:** April 2024 – Present
+
+### Key Responsibilities
 
 - **Infrastructure Automation:** Worked with reusable Terraform configurations and CloudFormation templates for AWS and Azure infrastructure provisioning.
 - **CI/CD Pipeline Engineering:** Automated application build and deployment workflows using Jenkins, GitHub Actions, Azure DevOps, and Groovy.
@@ -135,8 +140,6 @@
 - **Monitoring & Observability:** Used Prometheus, Grafana, CloudWatch, and Azure Monitor for infrastructure monitoring, dashboards, and alerting.
 - **Cloud Operations:** Worked with AWS services including EC2, VPC, IAM, S3, ECR, EKS, RDS, ALB, and CloudWatch.
 - **Production Support:** Supported production environments, troubleshot application and infrastructure issues, and participated in P1/P2 incident management and Root Cause Analysis.
-
-</details>
 
 ---
 
@@ -192,8 +195,6 @@
 
 ## 01. Enterprise E-Commerce Microservices Platform
 
-<img align="right" width="100" src="https://skillicons.dev/icons?i=aws,kubernetes,docker"/>
-
 **Technologies:** AWS EKS | ECR | Docker | Kubernetes | Helm | Azure DevOps
 
 - Deployed Docker-based microservices on Amazon EKS.
@@ -201,11 +202,7 @@
 - Configured Kubernetes Deployments, Services, Ingress, ConfigMaps, Secrets, and HPA.
 - Automated deployments using Azure DevOps YAML pipelines.
 
-<br clear="right"/>
-
 ## 02. Multi-Environment AWS Infrastructure Automation
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=terraform,aws,ansible"/>
 
 **Technologies:** AWS | Terraform | CloudFormation | Ansible | EC2 | VPC | IAM | S3
 
@@ -213,11 +210,7 @@
 - Managed VPCs, subnets, EC2, IAM, and S3 resources.
 - Used Ansible for configuration management.
 
-<br clear="right"/>
-
 ## 03. Enterprise CI/CD and Release Management Platform
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=jenkins,github,azure"/>
 
 **Technologies:** Jenkins | Azure DevOps | GitHub Actions | Git | Docker
 
@@ -225,11 +218,7 @@
 - Automated source control integration, builds, testing, and Docker image creation.
 - Supported application deployments and release management.
 
-<br clear="right"/>
-
 ## 04. DevSecOps Automation and Security Integration
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=jenkins,docker,linux"/>
 
 **Technologies:** SonarQube | Trivy | Checkov | OWASP ZAP | Jenkins
 
@@ -237,11 +226,7 @@
 - Automated code-quality checks and container vulnerability scanning.
 - Performed infrastructure security validation and application security testing.
 
-<br clear="right"/>
-
 ## 05. Cloud Monitoring, SRE and Disaster Recovery
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=prometheus,grafana,aws"/>
 
 **Technologies:** Prometheus | Grafana | CloudWatch | Azure Monitor | AWS Backup
 
@@ -249,11 +234,7 @@
 - Worked with alerting and observability tools.
 - Implemented AWS Backup strategies for disaster recovery.
 
-<br clear="right"/>
-
 ## 06. Personal AWS ECR-to-EKS Portfolio Website
-
-<img align="right" width="100" src="https://skillicons.dev/icons?i=aws,docker,kubernetes"/>
 
 **Technologies:** AWS | Docker | Amazon ECR | Amazon EKS | Kubernetes | HTML
 
@@ -261,34 +242,6 @@
 - Pushed the Docker image to a private Amazon ECR repository.
 - Deployed the application on Amazon EKS using Kubernetes manifests.
 - Configured Kubernetes deployment and LoadBalancer service.
-
-<br clear="right"/>
-
----
-
-# 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jaisaikumar002-debug&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=jaisaikumar002-debug&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaisaikumar002-debug&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-
-</div>
-
----
-
-# 🐍 CONTRIBUTION SNAKE ANIMATION
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/jaisaikumar002-debug/jaisaikumar002-debug/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
-
-</div>
 
 ---
 
@@ -345,6 +298,16 @@ October 2020 – April 2023
 
 ---
 
+# 🐍 GITHUB CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/jaisaikumar002-debug/jaisaikumar002-debug/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+
+</div>
+
+---
+
 # 🤝 LET'S CONNECT
 
 <div align="center">
@@ -379,12 +342,14 @@ October 2020 – April 2023
 
 </div>
 
-<!-- ANIMATED FOOTER -->
+<!-- PROFESSIONAL ANIMATED FOOTER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563eb&height=150&section=footer&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0c2340,70:075985,100:0ea5e9&height=160&section=footer&animation=twinkling"/>
 
 <div align="center">
 
-**CLOUD INFRASTRUCTURE | DEVOPS | AUTOMATION | KUBERNETES**
+### CLOUD INFRASTRUCTURE | DEVOPS | AUTOMATION | KUBERNETES
+
+**BUILD • AUTOMATE • DEPLOY • MONITOR • IMPROVE**
 
 </div>
