@@ -1,180 +1,262 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B33,35:075985,70:2563EB,100:38BDF8&height=230&section=header&text=ATTADA%20JAI%20SAI%20KUMAR&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Cloud%20DevOps%20Engineer%20%7C%20AWS%20%7C%20Azure%20%7C%20Kubernetes&descAlignY=58&descSize=15" width="100%" /><a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+DevOps+Engineer;AWS+%7C+Azure+%7C+Kubernetes+Specialist;Infrastructure+as+Code+%7C+Terraform;CI%2FCD+Automation+%7C+Jenkins+%7C+Azure+DevOps;Docker+%7C+EKS+%7C+AKS+%7C+Monitoring" alt="Typing SVG" />
-</a><br/><a href="https://github.com/jaisaikumar002-debug">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/attada-jaisaikumar">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:jaisaikumar002@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a><img src="https://komarev.com/ghpvc/?username=jaisaikumar002-debug&label=PROFILE%20VISITORS&color=0e75b6&style=for-the-badge" alt="Profile visitors" /></div>---
+<!-- ================= HERO SECTION ================= -->
 
-👨‍💻 About Me
+<div align="center">
 
-<img align="right" alt="DevOps Coding Animation" width="340" src="https://raw.githubusercontent.com/rajpratyush/rajpratyush/master/me.gif" />I'm a Cloud DevOps Engineer with 2+ years of experience at Tata Consultancy Services, working with the GE Aerospace account.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F3C78,100:0077B6&height=220&section=header&text=ATTADA%20JAI%20SAI%20KUMAR&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Infrastructure%20%7C%20Cloud%20DevOps%20Engineer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=AWS+%7C+AZURE+%7C+KUBERNETES+%7C+LINUX;Building+Scalable+Cloud+Infrastructure;Automating+CI%2FCD+Pipelines;Docker+%7C+Terraform+%7C+Jenkins;Cloud+DevOps+%7C+SRE+%7C+Automation" />
+</a>
+
+<br/>
+
+<a href="https://github.com/jaisaikumar002-debug">
+<img src="https://komarev.com/ghpvc/?username=jaisaikumar002-debug&label=PROFILE+VIEWS&color=0077B6&style=for-the-badge" />
+</a>
+
+<a href="https://github.com/jaisaikumar002-debug?tab=followers">
+<img src="https://img.shields.io/github/followers/jaisaikumar002-debug?label=Followers&style=for-the-badge&color=0F3C78" />
+</a>
+
+</div>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
+
+Hello! I'm **Attada Jai Sai Kumar**, a Cloud DevOps Engineer with **2+ years of experience** at Tata Consultancy Services (TCS), working on the GE Aerospace account.
 
 I focus on building, automating, deploying, and maintaining cloud infrastructure and containerized applications.
 
-- ☁️ Cloud platforms: AWS and Microsoft Azure
-- ⚙️ Infrastructure as Code: Terraform and CloudFormation
-- 🐳 Containerization: Docker and Kubernetes
-- 🔄 CI/CD: Jenkins, Azure DevOps and GitHub Actions
-- 📊 Monitoring: Prometheus, Grafana, CloudWatch and Azure Monitor
-- 🔐 DevSecOps: SonarQube, Trivy and Checkov
-- 🚀 Interested in Cloud Engineering, DevOps and SRE.
+- ☁️ Cloud Platforms: AWS & Microsoft Azure
+- 🚀 Infrastructure as Code: Terraform & CloudFormation
+- 🐳 Containerization: Docker & Kubernetes
+- 🔄 CI/CD: Jenkins, Azure DevOps & GitHub Actions
+- 📊 Monitoring: Prometheus, Grafana & CloudWatch
+- 🐧 Operating Systems: Linux, Ubuntu & RHEL
+- 🔐 DevSecOps: SonarQube, Trivy & Checkov
 
-<br clear="right"/>---
+**My goal:** Build reliable, scalable, secure, and automated cloud environments.
 
-🛠️ Technology Stack
-
-☁️ Cloud Platforms
-
-<p align="center">
-<a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" height="55" alt="AWS"/></a>
-<a href="https://azure.microsoft.com/"><img src="https://skillicons.dev/icons?i=azure" height="55" alt="Azure"/></a>
-<a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" height="55" alt="GCP"/></a>
-</p>⚙️ DevOps and Infrastructure Automation
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=terraform,ansible,docker,kubernetes,jenkins,githubactions,git,github" />
-</p>💻 Programming and Scripting
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,bash,java,linux" />
-</p>📈 Monitoring and Observability
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>🗄️ Databases and Other Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,nginx,vscode" />
-</p>---
-
-☁️ Cloud & DevOps Expertise
-
-<div align="center">Category| Technologies
-Cloud| AWS, Azure, GCP
-AWS Services| EC2, VPC, IAM, S3, EBS, EFS, RDS, ALB, ASG, Route 53, CloudWatch, Lambda, ECR, EKS
-Azure Services| Virtual Machines, VNet, Storage, Load Balancer, Azure Monitor, AKS
-Infrastructure as Code| Terraform, CloudFormation, Ansible
-CI/CD| Jenkins, Azure DevOps, GitHub Actions, AWS CodePipeline
-Containers| Docker, Kubernetes, EKS, AKS
-Kubernetes| Deployments, Services, Ingress, ConfigMaps, Secrets, PV, PVC, HPA
-GitOps| Argo CD
-Monitoring| Prometheus, Grafana, Dynatrace, CloudWatch, Azure Monitor
-DevSecOps| SonarQube, Trivy, Checkov, OWASP ZAP
-Scripting| Shell, Python, SQL
-Operating Systems| Linux
-
-</div>---
-
-💼 Professional Experience
-
-Cloud DevOps Engineer — Tata Consultancy Services (TCS)
-
-Client: GE Aerospace
-Location: Visakhapatnam, India
-Duration: April 2024 – Present
-
-- Support cloud infrastructure and production workloads in an enterprise environment.
-- Work with AWS services including EC2, VPC, IAM, S3, EKS, ECR and CloudWatch.
-- Automate infrastructure provisioning using Terraform and CloudFormation.
-- Build and maintain CI/CD pipelines using Jenkins and Azure DevOps.
-- Work with Docker and Kubernetes for containerized application deployments.
-- Configure Kubernetes Deployments, Services, Ingress, ConfigMaps and Secrets.
-- Support monitoring, troubleshooting, incident management and production operations.
-- Work with Prometheus, Grafana, CloudWatch and Azure Monitor.
+<br clear="right"/>
 
 ---
 
-🔄 End-to-End DevOps Workflow
+<!-- ================= TECH STACK ================= -->
 
-<div align="center"><img src="https://img.shields.io/badge/01-Git%20%26%20Source%20Control-181717?style=for-the-badge&logo=git&logoColor=white" />⬇️
+## ⚡ Technology Stack
 
-<img src="https://img.shields.io/badge/02-CI%20%26%20Build%20Automation-2563EB?style=for-the-badge&logo=jenkins&logoColor=white" />⬇️
+### ☁️ Cloud Platforms
 
-<img src="https://img.shields.io/badge/03-Code%20Quality%20%26%20Security-6D28D9?style=for-the-badge&logo=sonarqube&logoColor=white" />⬇️
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp" />
+</p>
 
-<img src="https://img.shields.io/badge/04-Docker%20Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white" />⬇️
+### 🚀 DevOps & Infrastructure
 
-<img src="https://img.shields.io/badge/05-Amazon%20ECR%20Image%20Registry-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />⬇️
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,ansible,githubactions,git,github" />
+</p>
 
-<img src="https://img.shields.io/badge/06-Kubernetes%20Deployment-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />⬇️
+### 💻 Programming & Operating Systems
 
-<img src="https://img.shields.io/badge/07-Monitoring%20%26%20Observability-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" /></div>---
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,python,java,mysql,postgres,nginx" />
+</p>
 
-🚀 Featured Projects
+### 📊 Monitoring & Automation
 
-1. Enterprise E-Commerce Microservices Platform
-
-Tech Stack: AWS EKS | ECR | Docker | Kubernetes | Helm | Azure DevOps
-
-- Deployed Docker-based microservices on Amazon EKS, managed images through ECR, configured Kubernetes resources and automated deployments using Azure DevOps YAML pipelines.
-
-2. Multi-Environment AWS Infrastructure Automation
-
-Tech Stack: AWS | Terraform | CloudFormation | Ansible | EC2 | VPC | IAM | S3
-
-- Automated AWS infrastructure provisioning using Terraform and CloudFormation, managing networking, compute, storage and IAM resources with Ansible configuration management.
-
-3. Enterprise CI/CD and Release Management Platform
-
-Tech Stack: Jenkins | Azure DevOps | GitHub Actions | Git | Docker
-
-- Built CI/CD pipelines for source control, automated builds, testing, Docker image creation, deployments and release management.
-
-4. DevSecOps Automation and Security Integration
-
-Tech Stack: SonarQube | Trivy | Checkov | OWASP ZAP | Jenkins
-
-- Integrated code-quality checks, container vulnerability scanning, infrastructure security validation and application security testing into Jenkins pipelines.
-
-5. Cloud Monitoring, SRE and Disaster Recovery
-
-Tech Stack: Prometheus | Grafana | CloudWatch | Azure Monitor | AWS Backup
-
-- Configured monitoring dashboards and alerting for cloud infrastructure and applications, alongside AWS Backup strategies for disaster recovery.
-
-6. Personal AWS ECR-to-EKS Portfolio Website
-
-Tech Stack: AWS | Docker | Amazon ECR | Amazon EKS | Kubernetes | HTML
-
-- Containerized a personal portfolio website, pushed the Docker image to Amazon ECR and deployed it on Amazon EKS using Kubernetes manifests.
+<p align="center">
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS_CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white" />
+<img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+</p>
 
 ---
 
-🏅 Certifications
+<!-- ================= EXPERIENCE ================= -->
 
-<div align="center"><img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /></div>- AWS Certified Solutions Architect – Associate (SAA-C03) — Score: 944/1000
-- Microsoft Azure Fundamentals (AZ-900)
-- TCS Generative AI and Cybersecurity
-- Python with AI/ML/DL — Grafx IT
-- Java Certification — Softenant
+## 💼 Professional Experience
+
+<table>
+<tr>
+<td width="100%">
+
+### Cloud DevOps Engineer – Tata Consultancy Services (TCS)
+
+**Client:** GE Aerospace
+
+**Duration:** April 2024 – Present
+
+- Worked with AWS and Azure cloud infrastructure and Terraform-based provisioning.
+- Automated CI/CD workflows using Jenkins, GitHub Actions and Azure DevOps.
+- Worked with Docker, Kubernetes, Amazon EKS and Azure AKS.
+- Managed Kubernetes Deployments, Services, Ingress, ConfigMaps, Secrets and HPA.
+- Worked with ArgoCD for continuous delivery workflows.
+- Used Prometheus, Grafana and CloudWatch for monitoring.
+- Supported production deployments, troubleshooting and incident management.
+
+</td>
+</tr>
+</table>
 
 ---
 
-🎓 Education
+<!-- ================= PROJECTS ================= -->
 
-Raghu Institute of Technology
+## 🚀 Featured Projects
 
-Bachelor of Technology — Electrical and Electronics Engineering
-October 2020 – April 2023
+<table>
+<tr>
+<td width="50%">
+
+### ☸️ E-Commerce Microservices Platform
+
+**Tech:** AWS EKS · ECR · Docker · Kubernetes · Helm · Azure DevOps
+
+Deployed containerized microservices on EKS, managed Docker images in ECR, configured Kubernetes resources and automated deployments through Azure DevOps YAML pipelines.
+
+</td>
+<td width="50%">
+
+### 🏗️ AWS Infrastructure Automation
+
+**Tech:** AWS · Terraform · CloudFormation · Ansible
+
+Automated AWS infrastructure provisioning using Terraform and CloudFormation, managing VPCs, subnets, EC2, IAM and S3 resources.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🔄 CI/CD & Release Management
+
+**Tech:** Jenkins · Azure DevOps · GitHub Actions · Docker
+
+Built CI/CD pipelines for source control, automated builds, testing, Docker image creation, deployments and release management.
+
+</td>
+<td width="50%">
+
+### 🔐 DevSecOps Automation
+
+**Tech:** SonarQube · Trivy · Checkov · OWASP ZAP
+
+Integrated security and code-quality tools into Jenkins pipelines for vulnerability scanning and infrastructure security validation.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📊 Cloud Monitoring & SRE
+
+**Tech:** Prometheus · Grafana · CloudWatch · Azure Monitor
+
+Configured infrastructure monitoring, dashboards, logging and alerting to support cloud operations and troubleshooting.
+
+</td>
+<td width="50%">
+
+### 🌐 Personal AWS Portfolio Website
+
+**Tech:** AWS · Docker · ECR · EKS · Kubernetes · HTML
+
+Containerized a personal portfolio website, pushed the image to Amazon ECR and deployed it on Amazon EKS.
+
+</td>
+</tr>
+</table>
 
 ---
 
-📬 Let's Connect
+<!-- ================= CERTIFICATIONS ================= -->
 
-<div align="center"><a href="https://github.com/jaisaikumar002-debug">
-<img src="https://img.shields.io/badge/GitHub-jaisaikumar002--debug-181717?style=for-the-badge&logo=github" />
-</a><a href="https://www.linkedin.com/in/attada-jaisaikumar">
-<img src="https://img.shields.io/badge/LinkedIn-Attada%20Jai%20Sai%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" />
-</a><a href="mailto:jaisaikumar002@gmail.com">
-<img src="https://img.shields.io/badge/Email-jaisaikumar002%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a></div>---
+## 🏆 Certifications
 
-<div align="center">💡 Automate Everything. Deploy Anywhere. Monitor Everything.
+<p align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Reliable+Cloud+Infrastructure;Automating+with+Terraform+%26+CI%2FCD;Learning+Continuously+%7C+Improving+Every+Day" alt="Animated footer" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,40:2563EB,100:071B33&height=120&section=footer&animation=fadeIn" width="100%" /></div>
+<img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+
+<img src="https://img.shields.io/badge/TCS-Generative_AI-0052CC?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/TCS-Cybersecurity-0052CC?style=for-the-badge" />
+
+</p>
+
+**AWS SAA-C03 Exam Score:** 944/1000
+
+---
+
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jaisaikumar002-debug&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaisaikumar002-debug&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=jaisaikumar002-debug&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/jaisaikumar002-debug/jaisaikumar002-debug/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Let's Connect
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/attada-jaisakumar">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:jaisaikumar002@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/jaisaikumar002-debug">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</p>
+
+<p align="center">
+📍 India &nbsp; | &nbsp; ☁️ Cloud DevOps &nbsp; | &nbsp; 🚀 Continuous Learning
+</p>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:0F3C78,100:020617&height=120&section=footer&animation=fadeIn" width="100%" />
+
+**BUILD • AUTOMATE • DEPLOY • MONITOR • IMPROVE**
+
+</div>
