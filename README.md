@@ -7,7 +7,7 @@
 
 <!-- PROFESSIONAL TYPING ANIMATION -->
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+Engineer;AWS+%7C+Azure+Cloud+Engineering;Kubernetes+%26+Docker+Orchestration;CI%2FCD+Pipeline+Automation;Terraform+%7C+Jenkins+%7C+Ansible;Building+Reliable+Cloud+Infrastructure;Production+Reliability+%26+Monitoring"/>
+<img src="https://readme-typing-svg.herokuapp.com?⁷font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Cloud+Infrastructure+Engineer;AWS+%7C+Azure+Cloud+Engineering;Kubernetes+%26+Docker+Orchestration;CI%2FCD+Pipeline+Automation;Terraform+%7C+Jenkins+%7C+Ansible;Building+Reliable+Cloud+Infrastructure;Production+Reliability+%26+Monitoring"/>
 
 <br/><br/>
 
@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/attada-jaisakumar">
+<a href="https://www.linkedin.com/in/attada-jaisaikumar">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
